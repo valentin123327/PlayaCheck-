@@ -1,0 +1,10 @@
+{
+    "status": {
+        "beach_quality": 9,
+        "travel_time": 10,
+        "sargassum_level": 2,
+        "starting_location": "Downtown Cancún",
+        "travel_time_range": "20–25 minutes"
+    },
+    "selected_beach": "Playa Delfines"
+}
